@@ -9,7 +9,7 @@
   "dependencies": {
     "clean-css": "^5.2.4",
     "html-minifier": "^4.0.0",
-    "minimatch": "^5.0.1",
+    "minimatch": "^10.2.1",
     "uglify-js": "^3.15.2"
   },
   "description": "auto Minify html、js、css and make it neat",
